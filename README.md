@@ -103,3 +103,47 @@ Handles UI and user interaction:
 ---
 
 ## Project Structure
+
+GameEngine — core game logic
+WordProvider — word generation and validation
+ScoreRecorder — score persistence
+MainWindow — UI controller
+main.cpp — application entry point
+mainwindow.ui — UI layout
+
+
+---
+
+## Build & Run
+
+### Using Qt Creator
+
+1. Open the project in Qt Creator
+2. Open the `.pro` file
+3. Configure build kit (Qt Desktop)
+4. Build the project
+5. Run the application
+
+---
+
+## Game Rules
+
+- The player must guess a 4-letter hidden word
+- Each guess must be valid
+- After each attempt:
+  - correct letters in correct position are shown
+  - correct letters in wrong position are indicated
+- Game ends after:
+  - correct guess, or
+  - exhausting attempts
+
+---
+
+## Possible Improvements
+
+- Add difficulty levels (word length variation)
+- Expand word dictionary
+- Improve UI with animations
+- Add statistics (win rate, streaks)
+- Replace local file storage with database
+- Add internationalization (multi-language support)
